@@ -54,6 +54,8 @@ attente sur le PC s'il n'y a pas de réseau).
 
 ## Problème ?
 
+Problèmes déjà signalés et leur état : [**Problèmes connus**](PROBLEMES_CONNUS.md).
+
 - La carte n'est pas détectée : vérifiez le câble USB (données, pas seulement charge). Le débit est
   trouvé automatiquement (115200 bauds d'abord, puis les autres si la carte ne répond pas lisiblement).
 - « Banc de test déjà ouvert » : une autre fenêtre de l'application (ou l'ancienne version) garde le port ;
