@@ -18,8 +18,7 @@ Collaboratif (SAE GEII).
 
 Désinstallation : *Paramètres > Applications > Banc de test JRC*. Vos données sont gardées.
 
-L'exe seul (`JRC_Banc_Test.exe`, page [Releases](../../releases/latest)) sert aux mises à jour
-automatiques ; ne le lancez pas depuis un lecteur réseau ou une clé : Windows peut le refuser
+Ne lancez pas l'application depuis un lecteur réseau ou une clé : Windows peut la refuser
 (« Windows ne parvient pas à accéder au périphérique… »). Utilisez l'installateur.
 
 Les fichiers macOS et Linux sont sur la page [**Releases**](../../releases/latest).
